@@ -3,7 +3,7 @@ export default function Header() {
     <header className="header">
       <div className="container header-inner">
         <a href="/" className="logo">
-          Shop<span>Mini</span>
+          Dream<span>Box</span>
         </a>
         <nav className="nav">
           <a href="/">Trang chủ</a>
@@ -11,7 +11,7 @@ export default function Header() {
           <a href="/about">Giới thiệu</a>
         </nav>
         <a href="/cart" className="cart-link">
-          🛒 Giỏ hàng (0)
+          Giỏ hàng (0)
         </a>
       </div>
     </header>
