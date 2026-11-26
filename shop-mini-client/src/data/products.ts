@@ -22,7 +22,7 @@ export const products: Product[] = [
     price: 360000,
     image: "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=600&q=80",
     category: "Decor",
-    stock: 7,
+    stock: 8,
   },
   {
     id: 3,
@@ -38,7 +38,7 @@ export const products: Product[] = [
     price: 125000,
     image: "https://images.unsplash.com/photo-1531346878377-a5be20888e57?auto=format&fit=crop&w=600&q=80",
     category: "Văn phòng phẩm",
-    stock: 25,
+    stock: 2,
   },
   {
     id: 5,
@@ -54,7 +54,7 @@ export const products: Product[] = [
     price: 230000,
     image: "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSHkM6lM4HI79q3uSuRYoPIjg6ODM08o9ZUL9sSDREZ3SebjHofvriokn3rnSiK55bN7IlJ1H7opUPTOtIsHdShuJKTEKstWhLwVIPXQOsS7N8aiITCl7yI&usqp=CAc",
     category: "Quà tặng",
-    stock: 9,
+    stock: 2,
   },
   {
     id: 7,

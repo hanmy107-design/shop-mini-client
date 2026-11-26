@@ -28,3 +28,22 @@ export function filterProducts(products: Product[], filter: ProductFilter = {}):
   if (sort === "desc") return [...result].sort((a, b) => b.price - a.price);
   return result;
 }
+
+// Tìm sản phẩm theo khoảng giá
+export function searchByPriceRange(
+  products: Product[],
+  min: number,
+  max: number
+): Product[] {
+  return products.filter((p) => p.price >= min && p.price <= max);
+}
+
+// Thống kê số lượng sản phẩm theo danh mục
+export function groupByCategory(
+  products: Product[]
+): Record<string, number> {
+  return products.reduce<Record<string, number>>((result, product) => {
+    result[product.category] = (result[product.category] || 0) + 1;
+    return result;
+  }, {});
+}
