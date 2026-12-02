@@ -13,12 +13,16 @@ export function getCategories(products: Product[]): string[] {
   return [...new Set(products.map((p) => p.category))];
 }
 
-export function filterProducts(products: Product[], filter: ProductFilter = {}): Product[] {
+export function filterProducts(
+  products: Product[],
+  filter: ProductFilter = {}
+): Product[] {
   const { keyword = "", category, maxPrice, sort } = filter;
-  const kw = keyword.trim().toLowerCase();
+  const kw = removeDiacritics(keyword);
 
   const result = products.filter((p) => {
-    const matchKeyword = p.name.toLowerCase().includes(kw);
+    const normalizedName = removeDiacritics(p.name);
+    const matchKeyword = !kw || normalizedName.includes(kw);
     const matchCategory = !category || p.category === category;
     const matchPrice = maxPrice === undefined || p.price <= maxPrice;
     return matchKeyword && matchCategory && matchPrice;
@@ -46,4 +50,14 @@ export function groupByCategory(
     result[product.category] = (result[product.category] || 0) + 1;
     return result;
   }, {});
+}
+
+export function removeDiacritics(str: string): string {
+  return str
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/đ/g, "d")
+    .replace(/Đ/g, "D")
+    .toLowerCase()
+    .trim();
 }
