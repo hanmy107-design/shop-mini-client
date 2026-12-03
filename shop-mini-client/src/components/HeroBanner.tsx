@@ -34,7 +34,7 @@ export default function HeroBanner({ onExploreClick, onQuickFilterGift }: Props)
 
         <div className="hero-highlight">
           <div className="hero-stat-card">
-            <strong>Giao nhanh 2h</strong>
+            <strong>Giao hàng nhanh</strong>
             <span>Nội thành &amp; đóng gói quà miễn phí</span>
           </div>
           <div className="hero-stat-card">

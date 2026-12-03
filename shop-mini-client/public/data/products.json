@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "name": "DreamBox Hộp Quà Starlight",
+    "price": 290000,
+    "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=600&q=80",
+    "category": "Hộp quà",
+    "stock": 14,
+    "description": "Hộp quà thiết kế chủ đề Starlight sang trọng, kèm thiệp chúc mừng và ruy băng tinh tế."
+  },
+  {
+    "id": 2,
+    "name": "Đèn Ngủ",
+    "price": 360000,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=600&q=80",
+    "category": "Decor",
+    "stock": 8,
+    "description": "Đèn ngủ ánh sáng vàng dịu ấm, tạo cảm giác thư thái cho phòng ngủ và góc học tập."
+  },
+  {
+    "id": 3,
+    "name": "Máy Phát Nhạc Chill Retro",
+    "price": 540000,
+    "image": "https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=600&q=80",
+    "category": "Đồ công nghệ",
+    "stock": 0,
+    "description": "Loa phát nhạc phong cách cổ điển, âm thanh ấm áp, kết nối Bluetooth ổn định."
+  },
+  {
+    "id": 4,
+    "name": "Sổ Tay & Sticker Dreamland",
+    "price": 125000,
+    "image": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?auto=format&fit=crop&w=600&q=80",
+    "category": "Văn phòng phẩm",
+    "stock": 2,
+    "description": "Sổ tay giấy dày chống thấm mực kèm bộ sticker chủ đề Dreamland dễ thương."
+  },
+  {
+    "id": 5,
+    "name": "Nến Thơm Hương Vân Mây",
+    "price": 175000,
+    "image": "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=600&q=80",
+    "category": "Thư giãn",
+    "stock": 11,
+    "description": "Nến thơm sáp đậu nành tự nhiên, hương thơm nhẹ nhàng giúp giảm căng thẳng cuối ngày."
+  },
+  {
+    "id": 6,
+    "name": "Gấu Bông Thỏ Mơ Màng",
+    "price": 230000,
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSHkM6lM4HI79q3uSuRYoPIjg6ODM08o9ZUL9sSDREZ3SebjHofvriokn3rnSiK55bN7IlJ1H7opUPTOtIsHdShuJKTEKstWhLwVIPXQOsS7N8aiITCl7yI&usqp=CAc",
+    "category": "Quà tặng",
+    "stock": 2,
+    "description": "Thú bông chất liệu nhung mịn êm ái, đường may tỉ mỉ, thích hợp làm quà tặng."
+  },
+  {
+    "id": 7,
+    "name": "Hộp Quà Sinh Nhật Pastel",
+    "price": 320000,
+    "image": "https://images.unsplash.com/photo-1513885535751-8b9238bd345a?auto=format&fit=crop&w=600&q=80",
+    "category": "Hộp quà",
+    "stock": 12,
+    "description": "Set hộp quà tông màu pastel ngọt ngào, đóng gói chỉn chu sẵn sàng trao tay."
+  },
+  {
+    "id": 8,
+    "name": "Gương Để Bàn Viền Đèn LED",
+    "price": 265000,
+    "image": "https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=600&q=80",
+    "category": "Decor",
+    "stock": 6,
+    "description": "Gương trang điểm để bàn tích hợp viền đèn LED 3 chế độ sáng, xoay góc linh hoạt."
+  },
+  {
+    "id": 9,
+    "name": "Hộp Quà Kỷ Niệm Vintage",
+    "price": 345000,
+    "image": "https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&w=600&q=80",
+    "category": "Hộp quà",
+    "stock": 9,
+    "description": "Hộp quà phong cách hoài cổ kèm giấy rơm trang trí và thiệp viết tay nghệ thuật."
+  },
+  {
+    "id": 10,
+    "name": "Set Quà Trà Hoa & Mật Ong",
+    "price": 280000,
+    "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=600&q=80",
+    "category": "Quà tặng",
+    "stock": 5,
+    "description": "Bộ quà tặng sức khỏe gồm trà hoa thảo mộc sấy lạnh và lọ mật ong hoa nhãn nguyên chất."
+  },
+  {
+    "id": 11,
+    "name": "Đồng Hồ LED Để Bàn Tối Giản",
+    "price": 210000,
+    "image": "https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?auto=format&fit=crop&w=600&q=80",
+    "category": "Decor",
+    "stock": 15,
+    "description": "Đồng hồ điện tử màn hình LED rõ nét, hiển thị giờ và nhiệt độ phòng, thiết kế hiện đại."
+  },
+  {
+    "id": 12,
+    "name": "Tranh Canvas Treo Tường Sunset",
+    "price": 195000,
+    "image": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=600&q=80",
+    "category": "Decor",
+    "stock": 10,
+    "description": "Tranh in vải canvas sắc nét chủ đề hoàng hôn, căng khung gỗ chắc chắn dễ treo."
+  },
+  {
+    "id": 13,
+    "name": "Tai Nghe Chụp Tai Pastel",
+    "price": 620000,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80",
+    "category": "Đồ công nghệ",
+    "stock": 7,
+    "description": "Tai nghe chụp tai đệm mút êm ái, màu pastel trẻ trung, hỗ trợ chống ồn thụ động."
+  },
+  {
+    "id": 14,
+    "name": "Bàn Phím Cơ Mini Không Dây",
+    "price": 790000,
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=600&q=80",
+    "category": "Đồ công nghệ",
+    "stock": 4,
+    "description": "Bàn phím cơ layout 75% gọn nhẹ, gõ êm tay, kết nối đa thiết bị qua Bluetooth và USB."
+  },
+  {
+    "id": 15,
+    "name": "Đèn Chiếu Sao Thiên Hà Mini",
+    "price": 310000,
+    "image": "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=600&q=80",
+    "category": "Đồ công nghệ",
+    "stock": 13,
+    "description": "Đèn chiếu hiệu ứng bầu trời sao và dải ngân hà lung linh, đi kèm điều khiển từ xa."
+  },
+  {
+    "id": 16,
+    "name": "Bộ Bút Highlight Màu Pastel (6 Cây)",
+    "price": 65000,
+    "image": "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&w=600&q=80",
+    "category": "Văn phòng phẩm",
+    "stock": 25,
+    "description": "Hộp 6 bút đánh dấu tông màu dịu mắt, mực ra đều và khô nhanh không lem giấy."
+  },
+  {
+    "id": 17,
+    "name": "Set Washi Tape Trang Trí Sổ",
+    "price": 85000,
+    "image": "https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?auto=format&fit=crop&w=600&q=80",
+    "category": "Văn phòng phẩm",
+    "stock": 18,
+    "description": "Bộ băng keo giấy họa tiết dễ thương, dễ bóc dán để trang trí bullet journal và thiệp."
+  },
+  {
+    "id": 18,
+    "name": "Kệ Đựng Bút Gỗ Để Bàn",
+    "price": 145000,
+    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=600&q=80",
+    "category": "Văn phòng phẩm",
+    "stock": 9,
+    "description": "Khay đựng bút và phụ kiện bằng gỗ tự nhiên chia nhiều ngăn giúp bàn học gọn gàng."
+  },
+  {
+    "id": 19,
+    "name": "Máy Khuếch Tán Tinh Dầu Vân Gỗ",
+    "price": 390000,
+    "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=600&q=80",
+    "category": "Thư giãn",
+    "stock": 6,
+    "description": "Máy phun sương khuếch tán tinh dầu siêu âm vận hành êm ái, tự ngắt khi cạn nước."
+  },
+  {
+    "id": 20,
+    "name": "Tinh Dầu Oải Hương Nguyên Chất",
+    "price": 150000,
+    "image": "https://images.unsplash.com/photo-1595981267035-7b04ca84a82d?auto=format&fit=crop&w=600&q=80",
+    "category": "Thư giãn",
+    "stock": 20,
+    "description": "Tinh dầu thiên nhiên chiết xuất hoa oải hương giúp thư giãn tinh thần và ngủ ngon hơn."
+  },
+  {
+    "id": 21,
+    "name": "Gối Ngủ Nhung Mềm Mại",
+    "price": 220000,
+    "image": "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=600&q=80",
+    "category": "Thư giãn",
+    "stock": 0,
+    "description": "Gối ôm vỏ nhung cao cấp ruột bông đàn hồi êm ái, phù hợp đặt sofa hoặc giường ngủ."
+  },
+  {
+    "id": 22,
+    "name": "Ly Sứ Đổi Màu Khi Rót Nước Nóng",
+    "price": 135000,
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=600&q=80",
+    "category": "Quà tặng",
+    "stock": 16,
+    "description": "Cốc sứ tráng men cảm biến nhiệt, tự động hiện họa tiết bất ngờ khi rót nước ấm."
+  },
+  {
+    "id": 23,
+    "name": "Móc Khóa Len Đan Tay Hình Gấu",
+    "price": 75000,
+    "image": "https://images.unsplash.com/photo-1559454403-b8fb88521f11?auto=format&fit=crop&w=600&q=80",
+    "category": "Quà tặng",
+    "stock": 22,
+    "description": "Móc khóa len handmade đan thủ công tỉ mỉ, phụ kiện treo balo hoặc chìa khóa xinh xắn."
+  },
+  {
+    "id": 24,
+    "name": "Khung Ảnh Gỗ Kèm Dây Đèn LED",
+    "price": 165000,
+    "image": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=600&q=80",
+    "category": "Quà tặng",
+    "stock": 11,
+    "description": "Khung gỗ lưu giữ ảnh kỷ niệm kèm kẹp gỗ mini và dây đèn LED đom đóm ấm áp."
+  }
+]
