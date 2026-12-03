@@ -1,4 +1,5 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import HeroBanner from "../components/HeroBanner";
 import SearchBar from "../components/SearchBar";
 import ProductList from "../components/ProductList";
 import type { Product } from "../data/products";
@@ -14,6 +15,8 @@ export default function HomePage() {
   const [category, setCategory] = useState("");
   const [sort, setSort] = useState<SortOrder | "">("");
 
+  const catalogRef = useRef<HTMLDivElement>(null);
+
   useEffect(() => {
     getProducts()
       .then((data) => setProducts(data))
@@ -21,12 +24,26 @@ export default function HomePage() {
       .finally(() => setLoading(false));
   }, []);
 
+  const scrollToCatalog = () => {
+    catalogRef.current?.scrollIntoView({ behavior: "smooth" });
+  };
+
   if (loading) {
-    return <p className="container status">Đang tải sản phẩm...</p>;
+    return (
+      <>
+        <HeroBanner onExploreClick={scrollToCatalog} />
+        <p className="container status">Đang tải sản phẩm...</p>
+      </>
+    );
   }
 
   if (error) {
-    return <p className="container status error">{error}</p>;
+    return (
+      <>
+        <HeroBanner onExploreClick={scrollToCatalog} />
+        <p className="container status error">{error}</p>
+      </>
+    );
   }
 
   const visible = filterProducts(products, {
@@ -37,20 +54,20 @@ export default function HomePage() {
 
   return (
     <>
-      <SearchBar
-        keyword={keyword}
-        category={category}
-        sort={sort}
-        categories={getCategories(products)}
-        onKeywordChange={setKeyword}
-        onCategoryChange={setCategory}
-        onSortChange={setSort}
-      />
-      <ProductList
-        title="Sản phẩm"
-        items={visible}
-        onAdd={() => {}}
-      />
+      <HeroBanner onExploreClick={scrollToCatalog} />
+
+      <div ref={catalogRef}>
+        <SearchBar
+          keyword={keyword}
+          category={category}
+          sort={sort}
+          categories={getCategories(products)}
+          onKeywordChange={setKeyword}
+          onCategoryChange={setCategory}
+          onSortChange={setSort}
+        />
+        <ProductList title="Sản phẩm" items={visible} />
+      </div>
     </>
   );
 }

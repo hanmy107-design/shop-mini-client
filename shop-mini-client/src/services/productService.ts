@@ -7,7 +7,8 @@ export async function getProducts(): Promise<Product[]> {
   if (!res.ok) {
     throw new Error(`Không tải được danh sách sản phẩm (mã lỗi ${res.status})`);
   }
-  return res.json();
+  const data: Product[] = await res.json();
+  return data.filter((p) => p.stock > 0);
 }
 
 export async function getProductById(id: number): Promise<Product | undefined> {

@@ -1,45 +1,48 @@
+import { Link } from "react-router";
+
 type Props = {
   onExploreClick?: () => void;
-  onQuickFilterGift?: () => void;
 };
 
-export default function HeroBanner({ onExploreClick, onQuickFilterGift }: Props) {
+export default function HeroBanner({ onExploreClick }: Props) {
   return (
-    <section className="hero-banner">
-      <div className="container hero-inner">
+    <section className="container hero-banner" aria-label="Giới thiệu DreamBox">
+      <div className="hero-inner">
         <div className="hero-content">
-          <span className="hero-badge">✨ Bộ sưu tập mới 2026</span>
+          <span className="hero-badge">✦ DreamBox Gift &amp; Decor Studio</span>
           <h1>
-            Quà tặng tinh tế &amp; <span>Decor</span> cho mọi khoảnh khắc
+            Gửi trao <span>yêu thương</span> qua từng món quà nhỏ
           </h1>
           <p>
-            Khám phá hộp quà xinh xắn, đèn ngủ ấm áp, phụ kiện decor và văn phòng phẩm
-            được chọn lọc kỹ lưỡng để gửi trao yêu thương mỗi ngày.
+            Khám phá bộ sưu tập hộp quà thiết kế, đồ decor xinh xắn, văn phòng
+            phẩm và phụ kiện thư giãn được tuyển chọn kỹ lưỡng cho mọi dịp đặc
+            biệt.
           </p>
+
           <div className="hero-actions">
-            <button type="button" className="btn hero-btn-primary" onClick={onExploreClick}>
-              Khám phá ngay
-            </button>
-            {onQuickFilterGift && (
-              <button
-                type="button"
-                className="btn hero-btn-secondary"
-                onClick={onQuickFilterGift}
-              >
-                Xem Hộp quà
+            {onExploreClick ? (
+              <button type="button" className="btn" onClick={onExploreClick}>
+                Khám phá ngay
               </button>
+            ) : (
+              <Link to="/" className="btn">
+                Khám phá ngay
+              </Link>
             )}
+            <Link to="/about" className="btn hero-btn-secondary">
+              Về DreamBox
+            </Link>
           </div>
         </div>
 
         <div className="hero-highlight">
           <div className="hero-stat-card">
-            <strong>Giao hàng nhanh</strong>
-            <span>Nội thành &amp; đóng gói quà miễn phí</span>
+            <strong>Hộp quà &amp; thiệp xinh</strong>
+            <span>Đóng gói chỉn chu, sẵn sàng trao tay</span>
           </div>
           <div className="hero-stat-card">
-            <strong>100% tuyển chọn</strong>
-            <span>Chất liệu an toàn, thẩm mỹ cao</span>
+            <strong>Đổi trả trong 7 ngày</strong>
+            <span>Hỗ trợ tận tâm, giao hàng nhanh chóng</span>
           </div>
         </div>
       </div>
