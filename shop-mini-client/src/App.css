@@ -711,6 +711,34 @@ body {
   color: var(--primary);
 }
 
+.cart-product {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.cart-thumb {
+  width: 60px;
+  height: 60px;
+  border-radius: var(--radius-md);
+  object-fit: cover;
+  border: 1px solid var(--border-light);
+  background: var(--bg-page);
+  flex-shrink: 0;
+}
+
+.cart-product-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.cart-product-info small {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
 /* ---------- FOOTER ---------- */
 .site-footer {
   margin-top: 48px;
