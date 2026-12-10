@@ -31,17 +31,7 @@ export default function CartPage() {
           {items.map(({ product, quantity }) => (
             <tr key={product.id}>
               <td>
-                <Link to={`/products/${product.id}`} className="cart-product">
-                  <img
-                    src={product.image}
-                    alt={product.name}
-                    className="cart-thumb"
-                  />
-                  <div className="cart-product-info">
-                    <span>{product.name}</span>
-                    <small>{product.category}</small>
-                  </div>
-                </Link>
+                <Link to={`/products/${product.id}`}>{product.name}</Link>
               </td>
               <td>{formatPrice(product.price)}</td>
               <td>
